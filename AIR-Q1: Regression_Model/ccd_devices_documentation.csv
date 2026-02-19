@@ -1,0 +1,13 @@
+Level,Module,CRDC Question/Table,Survey Question,Variable Name
+SCH, Internet Access and Devices,Wi-Fi Enabled Devices,Does the school provide Wi-Fi enabled devices for the majority (>75%) of its enrolled students?,SCH_INTERNET_WIFIENDEV
+SCH, School Characteristics,Students without a Specified Grade Level (usually alternative schools),"Elementary school-age students
+(about ages 3-10)",SCH_UGDETAIL_ES
+SCH, School Characteristics,Students without a Specified Grade Level (usually alternative schools),"Middle school-age students
+(about ages 11-13)",SCH_UGDETAIL_MS
+SCH, School Characteristics,Students without a Specified Grade Level (usually alternative schools),"High school-age students
+(about ages 14 or older)",SCH_UGDETAIL_HS
+SCH, School Characteristics,School Characteristics,Special education school,SCH_STATUS_SPED
+SCH, School Characteristics,School Characteristics,Magnet school or school operating a magnet program within the school,SCH_STATUS_MAGNET
+SCH, School Characteristics,School Characteristics,Charter school,SCH_STATUS_CHARTER
+SCH, School Characteristics,School Characteristics,Alternative school,SCH_STATUS_ALT
+SCH, School Characteristics,Magnet School Detail,Whether the entire school population participates in the magnet school program,SCH_MAGNETDETAIL
